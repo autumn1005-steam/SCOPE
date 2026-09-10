@@ -1,0 +1,42 @@
+protocol_version: scope-target-only-mechanism-v2.4.16-ablation-global-transitivity
+targets: [FRANKENSTEIN, DHFR]
+fewshot_ratios: [0.10, 0.25]
+seeds: [42, 43, 44]
+methods: [legacy_target_only, scope_target_only]
+optimizer_steps: 1500
+batch_size: 8
+learning_rate: 0.001
+generated_graphs: 64
+residual_dim: 8
+max_nodes: 186
+projection_iterations: 32
+projection_max_iterations: 256
+projection_check_interval: 8
+projection_damping: 0.5
+projection_max_dual_step: 5.0
+projection_continuation_min_step: 0.0009765625
+projection_continuation_max_attempts: 256
+projection_continuation_min_iterations: 8
+projection_tolerance: 0.002
+hard_realization_mode: degree_clustering_feasible
+hard_triangle_swap_rounds: 32
+hard_triangle_candidate_edges: 64
+hard_affinity_swap_rounds: 4
+hard_affinity_candidate_edges: 32
+strict_threshold: 0.5
+evaluation_degree_width: 512
+validation_access: forbidden
+test_access: forbidden
+source_access: forbidden
+hard_local_closure_swap_rounds: 0
+hard_local_closure_candidate_edges: 64
+local_closure_loss_weight: 0.0
+local_closure_intervention_weight: 0.0
+training_local_closure_redistribution: disabled
+projection_continuation_max_rejections_without_progress: 256
+external_heldout_target: FIRSTMM_DB
+external_heldout_preregistration_sha256: 1ba37a1c8e76e998820982f159e91e8b8ba46e09115d64ef2287fa4b6f4afd3a
+distributional_intervention_gradient_mode: relative
+projection_input_gauge: node_additive_zero_row
+projection_input_max_abs: 16.0
+projection_input_conditioning: elementwise_clamp

@@ -1,0 +1,10 @@
+Verified on 2026-09-10 with Python 3.10:
+
+47 passed in 11.05s
+
+Command:
+python -m pytest -q tests/scope/test_control.py tests/scope/test_decoder.py tests/scope/test_projection.py tests/scope/test_local_closure.py
+
+The full historical protocol suite is intentionally not represented as a
+public-release pass claim because it imports optional upstream stage-I
+artifact modules that are outside this data-free core package.

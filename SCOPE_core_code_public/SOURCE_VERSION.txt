@@ -1,0 +1,5 @@
+SCOPE core implementation snapshot
+Source package: SCOPE_v2416_core_code_5d9aab9
+Recorded source revision: 5d9aab9c0f5f4010f3edf66af991432f40a8090e
+Package date: 2026-09-10
+This file contains no runtime paths, credentials, datasets, or checkpoints.
